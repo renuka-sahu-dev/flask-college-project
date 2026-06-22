@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Profile</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="about-page">
+
+<img
+src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1200&auto=format&fit=crop"
+class="about-image">
+
+<h1>
+Worker Profile
+</h1>
+
+<p>
+Name: Ramesh Kumar
+</p>
+
+<p>
+City: Delhi
+</p>
+
+<p>
+Experience: 3 Years
+</p>
+
+<p>
+Skill: Cleaning & Cooking
+</p>
+
+<p>
+Expected Salary: ₹20000
+</p>
+
+<a href="/edit_profile">
+
+<button class="btn">
+Edit Profile
+</button>
+
+</a>
+
+<br><br>
+
+<a href="/upload_resume">
+
+<button class="btn">
+Upload Resume
+</button>
+
+</a>
+
+<br><br>
+
+<a href="/upload_document">
+
+<button class="btn">
+Upload Documents
+</button>
+
+</a>
+
+</div>
+
+</body>
+</html>

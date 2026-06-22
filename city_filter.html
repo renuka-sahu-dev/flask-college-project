@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>City Filter</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="form-box">
+
+<img
+src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?q=80&w=1200&auto=format&fit=crop"
+class="form-image">
+
+<h1>
+Filter Jobs By City
+</h1>
+
+<select>
+
+<option>Select City</option>
+
+<option>Delhi</option>
+<option>Mumbai</option>
+<option>Patna</option>
+<option>Lucknow</option>
+
+</select>
+
+<button class="btn">
+Search City
+</button>
+
+</div>
+<form action="/city_filter" method="POST">
+
+    <input type="text" name="city" placeholder="Enter City Name">
+
+    <br><br>
+
+    <button type="submit">Search City</button>
+
+</form>
+
+
+</body>
+</html>

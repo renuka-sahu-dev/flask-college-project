@@ -1,0 +1,17 @@
+<h1>Workers List</h1>
+
+<table border="1">
+  <tr>
+    <th>Name</th>
+    <th>Skill</th>
+    <th>City</th>
+  </tr>
+
+  {% for w in workers %}
+  <tr>
+    <td>{{ w.name }}</td>
+    <td>{{ w.skill }}</td>
+    <td>{{ w.city }}</td>
+  </tr>
+  {% endfor %}
+</table>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Job Details</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="job-page">
+
+<img src="{{ job[4] }}" class="job-image">
+
+<div class="job-info">
+
+<h1>
+{{ job[1] }}
+</h1>
+
+<p>
+City: {{ job[2] }}
+</p>
+
+<p>
+Salary: ₹{{ job[3] }}
+</p>
+
+<p>
+{{ job[5] }}
+</p>
+
+<a href="/apply/{{ job[0] }}">
+
+<button class="btn">
+Apply Now
+</button>
+
+</a>
+
+</div>
+
+</div>
+
+</body>
+</html>

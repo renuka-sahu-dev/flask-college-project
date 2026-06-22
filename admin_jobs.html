@@ -1,0 +1,17 @@
+<h1>All Jobs</h1>
+
+<table border="1">
+  <tr>
+    <th>Title</th>
+    <th>City</th>
+    <th>Salary</th>
+  </tr>
+
+  {% for j in jobs %}
+  <tr>
+    <td>{{ j.title }}</td>
+    <td>{{ j.city }}</td>
+    <td>{{ j.salary }}</td>
+  </tr>
+  {% endfor %}
+</table>

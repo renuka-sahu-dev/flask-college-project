@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Apply</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<form method="POST" class="form-box">
+
+<img
+src="{{ job[4] }}"
+class="form-image">
+
+<h1>
+Apply for {{ job[1] }}
+</h1>
+
+<input
+type="text"
+name="name"
+placeholder="Full Name"
+required>
+
+<input
+type="text"
+name="phone"
+placeholder="Phone Number"
+required>
+
+<input
+type="text"
+name="city"
+placeholder="Your City"
+required>
+
+<select name="salary">
+
+<option>
+Choose Expected Salary
+</option>
+
+<option>10000</option>
+<option>15000</option>
+<option>20000</option>
+<option>25000</option>
+<option>30000</option>
+
+</select>
+
+<button class="btn">
+Submit Application
+</button>
+
+</form>
+
+</body>
+</html>
